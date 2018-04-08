@@ -6,4 +6,4 @@
 
 > The one in the default package repository(at least the Ubuntu and Mint) is too old. If you already have it installed, remove it first.
 
-> And then install with binary distribution. Visit [cmake](https://cmake.org/download/). Try latest binary distribution.
+> And then install with binary distribution. Visit [cmake.org](https://cmake.org/download/). Try latest binary distribution.
