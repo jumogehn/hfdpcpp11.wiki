@@ -2,8 +2,8 @@ I added my little effort on this sample code for the book Headfirst Design Patte
 
 Things I've done from Glenn's original version
 * C++11 specifications applied
-* Google C++ Style Guide (https://google.github.io/styleguide/cppguide.html) applied
-* Multi platform support implemented via cmake (https://cmake.org/)
+* [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) applied
+* Multi platform support implemented via [cmake](https://cmake.org/)
 * Tested with Visual Leak Detector and confirmed no memory leak (One singlton sample has minor sort of leak but the other singlton sample solves it)
 * UML diagrams added
 
