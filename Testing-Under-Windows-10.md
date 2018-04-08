@@ -5,6 +5,5 @@
 > https://cmake.org/download/ You can get it from this location. And install it.
 
 **VLD**
-> If you want to check memory leak, try this one below:
-> https://github.com/KindDragon/vld
+> If you want to check memory leak, try this one : https://github.com/KindDragon/vld
 
