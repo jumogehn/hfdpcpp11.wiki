@@ -1,4 +1,4 @@
-I added a little effort on this sample code for the book Headfirst Design Patterns. And I want to share this with others. Originally this work has begun by [Glenn Puchtel](https://hfdpcpp.codeplex.com/). I just added some more efforts to it. Please feel free to contact me if you have any idea.
+I added a little effort on this sample code for the book Headfirst Design Patterns. And I want to share this with others. Originally this work has begun by [Glenn Puchtel](https://hfdpcpp.codeplex.com/). I just added some more to it. Please feel free to contact me if you have any idea.
 
 Things I've done from Glenn's original version
 * C++11 specifications applied
