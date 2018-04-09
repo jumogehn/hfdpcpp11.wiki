@@ -7,3 +7,4 @@ Jeonghum
 * [[Features]]
 * [[Environment Under Ubuntu]]
 * [[Environment Under Windows]]
+* How to build and test is explained in each and every README files for each and every patterns.
