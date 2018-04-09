@@ -1,4 +1,5 @@
-***hfdpcpp11***
+hfdpcpp11
+=========
 
 hfdpcpp11 means Headfirst Design Patterns' sample source codes for C++ 11 (C++ 0x).
 
