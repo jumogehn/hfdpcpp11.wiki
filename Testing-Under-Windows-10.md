@@ -1,3 +1,5 @@
+You only need Visual Studio and cmake.
+
 **Visual Studio**
 > Visual Studio 2015 or newer! But if you want to try using Visual Leak Detector, stay with 2015 VLD not yet support VS2017 or newer.
 
