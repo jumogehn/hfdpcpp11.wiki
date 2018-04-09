@@ -5,5 +5,5 @@ Originally this work has begun by [Glenn Puchtel](https://hfdpcpp.codeplex.com/)
 Jeonghum
 
 * [[Features]]
-* [[Testing Under Ubuntu]]
-* [[Testing Under Windows 10]]
+* [[Environment Under Ubuntu]]
+* [[Environment Under Windows 10]]
