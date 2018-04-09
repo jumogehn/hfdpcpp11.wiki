@@ -18,6 +18,6 @@ Things I've done from [my earlier version](https://github.com/Jeonghum/hfdpcpp_s
 
 I don't recommend to refer [my earlier version](https://github.com/Jeonghum/hfdpcpp_s) any more. Because
 * It includes many memory leaks.
-* Singlton pattern in it is specially not good.
+* Singlton pattern in it is especially not good. It is bad.
 
 Jeonghum
