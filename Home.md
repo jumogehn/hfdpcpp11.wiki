@@ -6,4 +6,4 @@ Jeonghum
 
 * [[Features]]
 * [[Environment Under Ubuntu]]
-* [[Environment Under Windows 10]]
+* [[Environment Under Windows]]
