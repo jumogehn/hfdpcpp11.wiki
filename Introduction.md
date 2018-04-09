@@ -1,4 +1,4 @@
-Things I've done from Glenn's original version
+Things I've done from [Glenn's original version](https://hfdpcpp.codeplex.com/)
 * C++11 specifications applied
 * [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) applied
 * Multi platform support implemented via [cmake](https://cmake.org/)
