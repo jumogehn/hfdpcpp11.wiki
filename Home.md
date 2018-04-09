@@ -1,4 +1,4 @@
-* [[Introduction]]
+* [[Features]]
 * [[Testing Under Ubuntu]]
 * [[Testing Under Windows 10]]
 
