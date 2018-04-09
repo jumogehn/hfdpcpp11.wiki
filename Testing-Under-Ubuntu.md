@@ -1,4 +1,6 @@
-**g++**
+It could be Mint, Redhat, CentOS, QNX or whatever Linux. You only need GCC and cmake.
+
+**g++ (GCC)**
 > sudo apt-get install build-essential
 
 **CMake**
