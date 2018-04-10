@@ -1,4 +1,4 @@
-It could be Mint, Redhat, CentOS, Fedora or whatever Linux and even QNX. You only need GCC and cmake. On Ubuntu and Mint it would be as shown below. Others would be similar and not difficult to find how to install..
+It could be Mint, Redhat, CentOS, Fedora or whatever Linux and maybe even QNX. (But I only tested on Mint.) You only need GCC and cmake. On Ubuntu and Mint it would be as shown below. Others would be similar and not difficult to find how to install..
 
 **g++ (GCC)**
 > sudo apt-get install build-essential
